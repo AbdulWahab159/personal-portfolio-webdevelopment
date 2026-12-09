@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Abdul Wahab's personal portfolio website.">
+  <title>Abdul Wahab | Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home">W<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Switch color theme" title="Switch theme">☼</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> AVAILABLE TO LEARN & COLLABORATE</p>
+          <h1>Hello, I'm<br><span>Abdul Wahab.</span></h1>
+          <h2>Computer Science Student <span class="accent">|</span> Aspiring Developer</h2>
+          <p class="hero-text">I’m passionate about technology, problem-solving, and creating useful digital experiences. This is my space to share what I’m learning and building.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">Explore my work <span>↗</span></a>
+            <a class="btn btn-outline" href="#contact">Get in touch</a>
+          </div>
+          <div class="social-note"><span class="line"></span> Curious mind. Continuous learner.</div>
+        </div>
+        <div class="hero-art" aria-label="Decorative profile illustration">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="profile-card">
+            <div class="avatar">AW</div>
+            <div class="profile-caption"><span class="tiny-dot"></span> STUDENT • DEVELOPER</div>
+            <div class="profile-name">Abdul Wahab</div>
+            <div class="profile-subtitle">Turning ideas into experiences.</div>
+          </div>
+          <div class="floating-chip chip-code">&lt;/&gt; Code</div>
+          <div class="floating-chip chip-idea">✦ Ideas</div>
+          <div class="sparkle sparkle-one">✳</div><div class="sparkle sparkle-two">✦</div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <section class="section section-soft" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">GET TO KNOW ME</p>
+          <h2>About <span>Me</span></h2>
+          <p>A little introduction and the journey I’m on.</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-mark"><span>01</span><div class="mark-circle">A<span>W</span></div><p>LEARN • BUILD • GROW</p></div>
+          <div class="about-content">
+            <h3>Technology inspires me to think differently.</h3>
+            <p>I’m Abdul Wahab, a student interested in computer science and modern technology. I enjoy learning how websites and applications work, exploring new tools, and improving my problem-solving skills.</p>
+            <p>My goal is to strengthen my technical knowledge through practice and projects, while creating work that is simple, helpful, and user-friendly.</p>
+            <div class="info-grid">
+              <div><span class="info-label">NAME</span><strong>Abdul Wahab</strong></div>
+              <div><span class="info-label">FIELD</span><strong>Computer Science</strong></div>
+              <div><span class="info-label">EDUCATION</span><strong>Student — add institution</strong></div>
+              <div><span class="info-label">LOCATION</span><strong>Pakistan</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">WHAT I’M LEARNING</p>
+          <h2>My <span>Skills</span></h2>
+          <p>Technologies and tools I’m developing my experience with.</p>
+        </div>
+        <div class="skills-layout">
+          <div class="skill-intro">
+            <div class="skill-icon">⌘</div>
+            <h3>Learning by doing.</h3>
+            <p>I believe the best way to improve is to keep practicing, building small projects, and staying curious.</p>
+            <span class="learning-tag">ALWAYS LEARNING ↗</span>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item"><div class="skill-top"><span>HTML</span><span>Structure</span></div><div class="skill-track"><span style="width:82%"></span></div></div>
+            <div class="skill-item"><div class="skill-top"><span>CSS</span><span>Design & layout</span></div><div class="skill-track"><span style="width:72%"></span></div></div>
+            <div class="skill-item"><div class="skill-top"><span>JavaScript</span><span>Interactivity</span></div><div class="skill-track"><span style="width:55%"></span></div></div>
+            <div class="skill-item"><div class="skill-top"><span>C++</span><span>Programming basics</span></div><div class="skill-track"><span style="width:58%"></span></div></div>
+            <div class="skill-item"><div class="skill-top"><span>MS Office</span><span>Productivity</span></div><div class="skill-track"><span style="width:78%"></span></div></div>
+          </div>
+        </div>
+        <p class="small-note">Skill bars are illustrative. Update them to reflect your actual experience.</p>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">A FEW THINGS I’VE WORKED ON</p>
+          <h2>Selected <span>Projects</span></h2>
+          <p>Practice projects that demonstrate my learning and creativity.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-visual visual-one"><span class="visual-label">01 / WEB DESIGN</span><div class="mini-window"><div class="window-dots">● ● ●</div><div class="mini-title">My Portfolio<span>.</span></div><div class="mini-lines"><i></i><i></i><i></i></div><div class="mini-button"></div></div></div>
+            <div class="project-info"><div class="project-meta"><span>HTML • CSS • JS</span><span>01</span></div><h3>Personal Portfolio</h3><p>A responsive website to introduce myself, highlight my skills, and share my work.</p><a href="#contact" class="text-link">Discuss this project ↗</a></div>
+          </article>
+          <article class="project-card">
+            <div class="project-visual visual-two"><span class="visual-label">02 / JAVASCRIPT</span><div class="calculator"><div class="calc-display">1,024</div><div class="calc-keys"><b>AC</b><b>÷</b><b>×</b><b>−</b><b>7</b><b>8</b><b>9</b><b>+</b><b>4</b><b>5</b><b>6</b><b>=</b></div></div></div>
+            <div class="project-info"><div class="project-meta"><span>HTML • CSS • JS</span><span>02</span></div><h3>Calculator Interface</h3><p>A simple calculator concept for practicing layout, JavaScript events, and basic logic.</p><a href="#contact" class="text-link">Discuss this project ↗</a></div>
+          </article>
+          <article class="project-card">
+            <div class="project-visual visual-three"><span class="visual-label">03 / PRODUCTIVITY</span><div class="todo-card"><div class="todo-heading">Today’s tasks <span>✦</span></div><p>✓ &nbsp; Review lecture notes</p><p>✓ &nbsp; Practice coding</p><p>○ &nbsp; Plan next project</p><div class="todo-progress"><i></i></div></div></div>
+            <div class="project-info"><div class="project-meta"><span>HTML • CSS • JS</span><span>03</span></div><h3>Task List Concept</h3><p>A clean task-list design idea focused on organizing everyday study activities.</p><a href="#contact" class="text-link">Discuss this project ↗</a></div>
+          </article>
+        </div>
+        <p class="small-note">These are sample project descriptions. Replace them with your real completed assignments and add working project links when available.</p>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">LET’S CONNECT</p>
+          <h2>Contact <span>Me</span></h2>
+          <p>Have a question, idea, or opportunity? Send me a message.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-copy">
+            <h3>Let’s make something<br><span>meaningful.</span></h3>
+            <p>I’m open to learning opportunities, collaboration, and connecting with people who enjoy technology.</p>
+            <div class="contact-detail"><span class="detail-icon">✉</span><div><small>EMAIL</small><a href="mailto:your.email@example.com">your.email@example.com</a></div></div>
+            <div class="contact-detail"><span class="detail-icon">⌖</span><div><small>LOCATION</small><strong>Pakistan</strong></div></div>
+            <p class="contact-hint">Remember to replace the sample email with your own email address.</p>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <label for="visitorName">Your name</label><input id="visitorName" name="name" type="text" placeholder="Enter your name" required>
+            <label for="visitorEmail">Your email</label><input id="visitorEmail" name="email" type="email" placeholder="Enter your email" required>
+            <label for="visitorMessage">Your message</label><textarea id="visitorMessage" name="message" rows="5" placeholder="Write your message..." required></textarea>
+            <button class="btn btn-primary submit-btn" type="submit">Send message <span>↗</span></button>
+            <p class="form-status" id="formStatus" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner"><a class="logo" href="#home">W<span>.</span></a><p>Designed & built by Abdul Wahab · <span id="year"></span></p><a href="#home" class="back-top">BACK TO TOP ↑</a></div>
+  </footer>
+</body>
+</html>
